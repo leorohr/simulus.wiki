@@ -10,3 +10,4 @@ Project workspaces:
 * [GitHub](https://github.com/leorohr/simulus)
 * [Facebook](https://www.facebook.com/groups/1521969721398522/)
 * WhatsApp
+* Evernote (await notification email)
