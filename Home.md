@@ -9,5 +9,5 @@ The project is currently under development with implementation ongoing.
 Project workspaces:
 * [GitHub](https://github.com/leorohr/simulus)
 * [Facebook](https://www.facebook.com/groups/1521969721398522/)
-* WhatsApp
+* [WhatsApp](https://web.whatsapp.com/)
 * Evernote (await notification email)
