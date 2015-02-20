@@ -10,7 +10,8 @@ XML Schema (as required for the map editor).  Not all tags maybe required in the
 * height
 * width
 * tile_size_height
-* tile_size_width
+* tile_size_width  
+
 comment: grid should be a square i.e. X x Y where x=y.  Also tile sizes should be a multiple of height & width of the map.
 
 **Grid (grid) => consisting of Tiles (tile)**
