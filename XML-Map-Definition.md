@@ -24,20 +24,20 @@ comment: grid should be a square i.e. X x Y where x=y.  Also tile sizes should b
 * isBlock {true, false}
 
 Example land:
-      <x>08</x>
-      <y>00</y>
-      <type>land</type>
-      <subType>CITY</subType>
-      <direction/>
-      <laneNo/>
-      <isBlock/>
+`<x>08</x>`
+`<y>00</y>`
+`<type>land</type>`
+`<subType>CITY</subType>`
+`<direction/>`
+`<laneNo/>`
+`<isBlock/>`
 
 Example lane:
-      <x>00</x>
-      <y>00</y>
-      <type>lane</type>
-      <subType/>
-      <direction>EAST</direction>
-      <laneNo>0</laneNo>
-      <isBlock>true</isBlock>
+`<x>00</x>`
+`<y>00</y>`
+`<type>lane</type>`
+`<subType/>`
+`<direction>EAST</direction>`
+`<laneNo>0</laneNo>`
+`<isBlock>true</isBlock>`
 
