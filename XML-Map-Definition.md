@@ -1,4 +1,4 @@
-XML Schema (as required for the map editor).  Not all tags maybe required in the actual Java implementation or perhaps others will need to be added.
+XML Schema.  Not all tags maybe required in the actual Java implementation or perhaps others will need to be added.
 
 **Map Details (map_details):**
 * name
@@ -7,10 +7,8 @@ XML Schema (as required for the map editor).  Not all tags maybe required in the
 * author
 
 **Map Specification (map_specs)**
-* height
-* width
-* tile_size_height
-* tile_size_width  
+* canvas_szie
+* number_of_tiles
 
 comment: grid should be a square i.e. X x Y where x=y.  Also tile sizes should be a multiple of height & width of the map.
 
@@ -20,6 +18,26 @@ comment: grid should be a square i.e. X x Y where x=y.  Also tile sizes should b
 * x {00-99}
 * y {00-99}
 * type {land, lane, intersection}
+* subType {grass, dirt, city}
 * direction {north, south, east, west}
+* laneNo {0, 1, 2, 3}
+* isBlock {true, false}
 
-N.B. see example 5x5 map file uploaded in editor src
+Example land:
+      <x>08</x>
+      <y>00</y>
+      <type>land</type>
+      <subType>CITY</subType>
+      <direction/>
+      <laneNo/>
+      <isBlock/>
+
+Example lane:
+      <x>00</x>
+      <y>00</y>
+      <type>lane</type>
+      <subType/>
+      <direction>EAST</direction>
+      <laneNo>0</laneNo>
+      <isBlock>true</isBlock>
+
